@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #020000;
+}
+
+#top {
+  background-color: #111;
+  color: rgb(81, 41, 41);
+  padding: 30px 60px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-img {
+  width: 60px;
+}
+
+.title h1 {
+  font-size: 24px;
+}
+
+.title h3 {
+  font-size: 14px;
+  font-weight: normal;
+  color: #aaa;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  color: rgb(3, 0, 0);
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #00ffd5;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+  width: 100%;
+}
+
+.intro {
+  padding: 80px 60px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.skill-icon {
+  height: 50px;
+  width: auto;
+}
